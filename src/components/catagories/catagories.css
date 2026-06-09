@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* catagories start */
+
+.box-top{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+}
+
+.tire-df{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.tire {
+  width: 33px;
+  height: 2px;
+  background-color: #ed553b;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: capitalize;
+  color: #ed553b;
+}
+
+.heading{
+    font-size: 35px;
+    font-weight: bold;
+    color: #393280;
+    margin-bottom: 40px;
+}
+
+.btn-wrap{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.button1,.button2{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border:1px solid #e5e3da;
+    position: relative;
+}
+
+.button1 span{
+    position: absolute;
+    transform: translate(100%,70%);
+    font-size: 20px;
+    color: #8c8c8c;
+}
+
+.button2{
+    background-color: #ed553b;
+}
+
+.button2 span{
+     position: absolute;
+    transform: translate(100%,70%);
+    font-size: 20px;
+    color: white;
+}
+
+
+.lorem{
+    font-size: 18px;
+    font-weight: 500;
+    color: #393280ad;
+    line-height: 32px;
+}
+
+/* catagories done */
+
+/* container start */
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.books{
+    text-align: center;
+}
+
+.rectangle11,.rectangle12,.rectangle13{
+    margin-bottom: 30px;
+}
+
+.sarlavha{
+    font-size: 28px;
+    font-weight: 600;
+    color: #393280;
+    margin-bottom: 30px;
+}
+
+.message{
+    font-size: 18px;
+    font-weight: 400;
+    color: #393280ad;
+    line-height: 32px;
+}
+
+/* container done */
+
+span button{
+    margin-left: 680px;
+    margin-bottom: 120px;
+}

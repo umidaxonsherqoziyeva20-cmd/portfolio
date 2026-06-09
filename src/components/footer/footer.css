@@ -1,0 +1,105 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* column1 start */
+
+.coltext {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 34px;
+  letter-spacing: 2%;
+  color: #011627;
+  margin-bottom: 40px;
+}
+
+.col-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.col-box i {
+  font-size: 30px;
+  color: white;
+  background-color: #ed553b;
+  width: 50px;
+  height: 50px;
+  padding: 10px;
+  border-radius: 50%;
+}
+
+/* column1 done */
+
+/* column2 start */
+
+.company {
+  font-size: 25px;
+  font-weight: bold;
+  letter-spacing: 2%;
+  text-transform: uppercase;
+  color: #ed553b;
+  margin-bottom: 30px;
+}
+
+/* column2 done */
+
+/* column3 start */
+
+.footer-container{
+  background: linear-gradient(40deg,#ffe5e5,#f5fffe,#ffffff,#ffffff);
+    padding: 30px;
+
+}
+
+.ft-container {
+  display: flex;
+  align-items: top;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.column2 li {
+  margin-bottom: 20px;
+}
+
+.colldf {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.srl {
+  font-size: 18px;
+  font-weight: 500;
+  color: #ed553b;
+  margin-bottom: 10px;
+}
+
+.sm {
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 20px;
+  color: #011627;
+  margin-bottom: 10px;
+}
+
+.date {
+  color: #f6d55c;
+  letter-spacing: 5.5%;
+  font-weight: 400;
+}
+
+.coldf{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.endcol span{
+    color: #ed553b;
+}
+/* column3 done */

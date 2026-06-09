@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: sans-serif;
+}
+
+/* top start */
+.top i{
+    color: white;
+}
+
+i:hover{
+    cursor: pointer;
+}
+
+.top{
+    background-color: #393280;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    margin-bottom: 20px;
+}
+
+.left{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.left span{
+    color: white;
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.right{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+/* top done */
+
+/* middle start */
+
+.middle{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0px 30px;
+}
+
+.circle{
+    width: 86px;
+    height: 86px;
+    border-radius: 50%;
+    background-color: #c4c4c4;
+}
+
+.input-wrap i {
+    transform: rotate(90deg);
+}
+
+.input-wrap{
+    background-color: #f6f6f6;
+    width: 617px;
+    height: 45px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+}
+
+input{
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    background-color: #f6f6f6;
+    font-weight: 500;
+    color: #BCBCBC;
+    outline: none;
+    border: none;
+}
+
+.icon-wrap{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.box{
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.box i{
+    width: 12px;
+    height: 13px;
+    color: #393280;
+}
+
+.box h2{
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #393280;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.icon-wrap .stick{
+    width: 2px;
+    height: 20px;
+    background-color:#c4c4c4;
+}
+
+/* middle done */

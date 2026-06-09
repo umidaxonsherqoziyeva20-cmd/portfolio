@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.ulBox ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+li span{
+    color: red;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    list-style: none;
+}
+
+li{
+    color: black;
+    font-size: 18px;
+    font-weight: 550;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    list-style: none;
+    cursor: pointer;
+}
+
+li span:hover{
+    color: black;
+    transition: all .2s;
+}
+
+li:hover{
+    color: red;
+    transition: all .2s;
+}
+
+.stick{
+    width: 2px;
+    height: 20px;
+    background-color:#c4c4c4;
+}

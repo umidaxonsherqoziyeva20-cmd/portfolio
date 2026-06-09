@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+    padding: 30px;
+    margin-bottom: 70px;
+    background: linear-gradient(90deg,#ffe5e5,#f5fffe,#f5fffe);
+}
+
+.bookname{
+    font-size: 50px;
+    font-weight: bold;
+    color: #393280;
+    text-transform: capitalize;
+    margin-bottom: 35px;
+}
+
+.rule{
+    width: 101px;
+    height: 3px;
+    background-color: #ed553b;
+    margin-bottom: 15px;
+}
+
+.lettersp{
+    font-size: 15px;
+    letter-spacing: 16%;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: #888888;
+    margin-bottom: 35px;
+}
+
+.middletitle{
+    font-size: 30px;
+    font-weight: bold;
+    text-transform: capitalize;
+    color: #393280;
+    margin-bottom: 30px;
+}
+
+.loremip{
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 2%;
+    line-height: 208%;
+    color: #7a7a7a;
+    margin-bottom: 30px;
+}
+
+.sell{
+    font-size: 25px;
+    font-weight: 700;
+    color: #ed553b;
+    letter-spacing: 2%;
+    margin-bottom: 120px;  
+}
